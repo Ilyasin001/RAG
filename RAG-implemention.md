@@ -1,7 +1,7 @@
 Stack: 
-    -   python : programming language 
-    -   LangChain : framework for building agents 
-    -   Qdrant / Chroma : 
+    -   python
+    -   LangChain
+    -   Qdrant / Chroma 
     -   Sentence Transformers
     -   LLM API
     -   Streamlit
@@ -45,3 +45,10 @@ chunking ensures the document ingested into the model isn't too large to prevent
     - use a text splitter to correctly seperate paragraphs and sections within the ingested document
     - use chunk overlaps 
     - loop between all scripts, split the documents into chunks and store them in an array/memory
+
+Step three: Embedding
+lists of numbers representing the meaning of text (semantic co-ordinates) stored in vector databases
+    - initialise the vector database client for connection 
+    - index scripts locally in another file/folder
+    - ensure the scripts being indexed exist and are correct format
+    - define where the data lives (locally or in .env)
