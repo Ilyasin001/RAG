@@ -35,3 +35,13 @@ dependecies :
     -   beautifulsoup4 
 
 Step one: Data Ingestion
+    - pull the url into a function 
+    - use bs4 to parse the content from that page
+    - langchain to create a document 
+    - collect metadata for the document (more metadata = more specific and intelligent)
+
+Step two: Chunking
+chunking ensures the document ingested into the model isn't too large to prevent diluting the signal with "noise" / too much information for the model sift through
+    - use a text splitter to correctly seperate paragraphs and sections within the ingested document
+    - use chunk overlaps 
+    - loop between all scripts, split the documents into chunks and store them in an array/memory
